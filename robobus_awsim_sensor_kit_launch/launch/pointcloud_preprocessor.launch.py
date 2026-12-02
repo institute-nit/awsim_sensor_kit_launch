@@ -67,7 +67,7 @@ def generate_launch_description():
     def add_launch_arg(name: str, default_value=None):
         launch_arguments.append(DeclareLaunchArgument(name, default_value=default_value))
 
-    awsim_sensor_kit_launch_share_dir = get_package_share_directory("awsim_sensor_kit_launch")
+    awsim_sensor_kit_launch_share_dir = get_package_share_directory("robobus_awsim_sensor_kit_launch")
     add_launch_arg("use_multithread", "False")
     add_launch_arg("use_intra_process", "False")
     add_launch_arg("pointcloud_container_name", "pointcloud_container")

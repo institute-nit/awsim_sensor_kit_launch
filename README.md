@@ -1,4 +1,4 @@
-# awsim_sensor_kit_launch
+# robobus_awsim_sensor_kit_launch
 
 🗃️ This is an archived repository.
 
