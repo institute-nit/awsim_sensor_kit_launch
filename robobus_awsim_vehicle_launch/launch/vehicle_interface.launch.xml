@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <!-- AWSIM receives Autoware control commands directly; no chassis driver (pix_robobus_driver) in simulation. -->
+  <arg name="vehicle_id" default="$(env VEHICLE_ID default)"/>
+</launch>
